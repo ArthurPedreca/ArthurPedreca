@@ -1,15 +1,11 @@
 {
- "updated": "2026-12-13T21:55:25.948Z",
+ "updated": "2026-12-14T14:28:51.226Z",
  "available": true,
  "note": "Taking new projects",
- "totalLastYear": 2646,
- "active90": 49,
- "contributions90": 234,
+ "totalLastYear": 2628,
+ "active90": 48,
+ "contributions90": 191,
  "days": [
-  {
-   "date": "2026-09-15",
-   "count": 43
-  },
   {
    "date": "2026-09-16",
    "count": 6
@@ -364,6 +360,10 @@
   },
   {
    "date": "2026-12-13",
+   "count": 0
+  },
+  {
+   "date": "2026-12-14",
    "count": 0
   }
  ]
